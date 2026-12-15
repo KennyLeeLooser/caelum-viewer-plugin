@@ -10,6 +10,7 @@ Der Viewer rendert lokal (Software-Renderer, kein Fenster nötig). Ausgaben land
 
 ## Werkzeuge (MCP-Server `caelum-viewer`)
 - `model_info(path)` – Format, Dreiecke, Teile, Maße in m, Animationen, gespeicherte Stopps.
+- Spielkasten (`spielkasten_*.json` oder ein Modul-GLB daneben): Animationen „Explosion“ (0–1,5) und „Bauablauf (Takte)“ – mit `render`/GIF und Animation wie jede andere ausgeben.
 - `preview(path, view?)` – liefert ein Bild zurück: so siehst du das Modell selbst. Ansichten: Vorne, Hinten, Links,
   Rechts, Oben, Unten, Iso oder eigene Gieren/Nicken-Winkel.
 - `render(path, formats=[png|jpg|pdf|gif], preset?, views?)` – alle Stopps ausgeben; PDF-Datenblatt mit Maßseite, Kopfzeile,

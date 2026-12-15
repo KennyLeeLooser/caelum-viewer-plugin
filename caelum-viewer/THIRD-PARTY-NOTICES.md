@@ -16,6 +16,7 @@ Der Caelum 3D-Viewer (© 2026 Caelum GmbH, Kenny Looser) enthält die folgenden 
 | netDxf (DXF lesen) | 2023.11.10 | MIT | © Daniel Carvajal |
 | MicroCom.Runtime | – | MIT | © 2021 Nikita Tsukanov |
 | Tmds.DBus.Protocol | – | MIT | Tom Deseyn |
+| three.js (nur Web-Fassung auf caelum.one: Darstellung, GLTFLoader, RoomEnvironment; `web/vendor/three-caelum.js`) | 0.170.0 (r170) | MIT | © 2010–2024 three.js authors |
 
 Eigene Teile ohne Fremdcode: Software-Renderer, GIF-Encoder (LZW, Median-Cut), OBJ- und STL-Leser.
 

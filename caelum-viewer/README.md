@@ -4,6 +4,7 @@ Der Caelum 3D-Viewer lässt Claude Code und Codex 3D-Dateien ansehen und ausgebe
 Dieses Repo ist ein Plugin-Marktplatz (`caelum-viewer`) mit dem Plugin `caelum-viewer`.
 
 - **Formate:** GLB, glTF, OBJ, STL, 3MF, DXF direkt; FBX, USDZ und BLEND über ein installiertes [Blender](https://www.blender.org/).
+- **Spielkasten (neu in 1.4.0):** `spielkasten_*.json` öffnet ein Fahrzeug aus Modulen mit zwei Animationen – „Explosion“ (stufenlos auseinanderziehen) und „Bauablauf (Takte)“ (Teile fliegen Schritt für Schritt ein, Takt in der Statuszeile).
 - **Ausgabe:** PNG, JPG, PDF-Datenblatt mit Maßen, GIF als 360°-Drehung, Kamerafahrt oder Animation – ohne Abschneiden.
 - **Vorschau:** Claude bekommt ein Bild zurück und sieht das Modell selbst; `show_model` zeigt es als echte 3D-Ansicht im Chat (drehen, zoomen, Animation, GIF).
 
